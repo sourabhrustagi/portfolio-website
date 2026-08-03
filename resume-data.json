@@ -1,0 +1,82 @@
+{
+  "personal": {
+    "name": "Sourabh Rustagi",
+    "title": "Engineering Manager & Mobile Tech Leader",
+    "phone": "+91-9818258311",
+    "email": "sourabhrustagi1@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sourabh-rustagi/",
+    "location": "Noida, India",
+    "dob": "15th December 1988",
+    "languages": ["English", "Hindi"],
+    "summary": "Highly experienced engineering manager and mobile tech leader with 14 years in software development, project management, and team leadership. Expert in Android, iOS, cross-platform mobile stack, and software architecture. Proven success guiding cross-functional teams in the design and delivery of user-centric, scalable solutions."
+  },
+  "education": [
+    {
+      "degree": "MCA (Master of Computer Applications)",
+      "institution": "Sikkim Manipal University"
+    },
+    {
+      "degree": "B.Com. (Bachelor of Commerce)",
+      "institution": "Delhi University"
+    }
+  ],
+  "technical_skills": {
+    "languages": ["Kotlin", "Swift", "Java", "Dart", "Flutter"],
+    "frameworks_stacks": ["Android SDK", "iOS SDK", "Flutter", "React Native", "Spring Boot"],
+    "management_tools": ["Agile Project Management", "Jira", "Microsoft Teams", "Slack"],
+    "design_tools": ["Photoshop", "GIMP", "InVision", "Figma", "Zeplin"],
+    "payment_gateways": ["Bharat Bill Payment System (BBPS)", "Aadhaar Enabled Payment System (AePS)", "Domestic Money Transfer (DMT)", "iPay", "PayUMoney", "PayUBiz", "RazorPay", "Paytm", "Mobikwik", "JusPay", "Google In-App Billing"],
+    "databases_storage": ["SQLite3", "Firebase Database", "MySQL", "Shared Preferences"],
+    "ai_workflows": ["Cursor", "Claude AI", "Microsoft Copilot"]
+  },
+  "work_experience": [
+    {
+      "role": "Engineering Manager",
+      "company": "Spice Money",
+      "period": "Mar'24 - Ongoing",
+      "project": "Spice Money Adhikari – Rural Fintech Enablement",
+      "urls": [
+        "https://play.google.com/store/apps/details?id=in.spicemudra",
+        "https://adhikari.spicemoney.com/login"
+      ],
+      "key_achievements": [
+        "Spearheaded implementation of BBPS and wallet features across mobile and web.",
+        "Innovated Bulk BBPS feature, enabling multi-bill payments in one go and boosting business by 10%.",
+        "Applied Clean Architecture, TDD, and mobile engineering best practices.",
+        "Managed hiring, onboarding, 1:1s, and career development for mobile engineering team."
+      ]
+    },
+    {
+      "role": "Mobile Lead Developer",
+      "company": "Wander Innovations",
+      "period": "Sep'18 - Mar'24",
+      "project": "AEON Wallet Malaysia: Scan to Pay",
+      "urls": [
+        "https://play.google.com/store/apps/details?id=today.wander.acs&hl=en"
+      ],
+      "key_achievements": [
+        "Scaled AEON Wallet to over 2 Million active users across Android, iOS, and Huawei.",
+        "Migrated legacy Android applications to Flutter for improved performance and maintainability.",
+        "Mentored and led high-performing mobile engineering team."
+      ]
+    },
+    {
+      "role": "Sr. Android Developer",
+      "company": "Publicis Sapient",
+      "period": "Mar'18 - Sep'18",
+      "projects": ["SunCorp App", "Bed Bath & Beyond"]
+    },
+    {
+      "role": "Sr. Android Developer",
+      "company": "MindYourFleet",
+      "period": "Mar'16 - Mar'18",
+      "projects": ["Sewa Cabs (Customer)", "Sewa Cabs (Driver)"]
+    },
+    {
+      "role": "Sr. Android Developer",
+      "company": "Senpiper",
+      "period": "Dec'14 - Feb'16",
+      "projects": ["SenPiper Enterprise App"]
+    }
+  ]
+}

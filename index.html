@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sourabh Rustagi | Engineering Manager & Mobile Tech Leader</title>
+    <meta name="description" content="Portfolio of Sourabh Rustagi - Engineering Manager and Mobile Tech Leader with 14+ years of experience in Android, iOS, Flutter, React Native, and Fintech solutions.">
+    <meta name="keywords" content="Sourabh Rustagi, Engineering Manager, Mobile Tech Leader, Fintech, Android, iOS, Flutter, React Native, Spice Money, AEON Wallet">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sourabh Rustagi | Engineering Manager & Mobile Tech Leader">
+    <meta property="og:description" content="14+ years leading mobile engineering, scaling fintech applications to millions of users, and mentoring high-ownership teams.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid-pattern"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-container" id="navbar">
+        <nav class="navbar">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Sourabh<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <button class="btn btn-outline btn-sm" id="btn-open-resume">
+                    <i class="fa-solid fa-file-pdf"></i> Resume
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Engineering Manager & Mobile Architect</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Building Scalable Mobile Apps & <span class="gradient-text">Fintech Solutions</span>
+                    </h1>
+                    <p class="hero-description">
+                        14+ years of experience leading cross-functional engineering teams, driving mobile application architecture across <strong>Android, iOS, Flutter & React Native</strong>, and scaling platforms that empower millions of users.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            <span>View Featured Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-lg">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Get In Touch</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sourabh-rustagi/" target="_blank" rel="noopener noreferrer" class="btn btn-icon" title="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card-wrapper">
+                    <div class="glass-card profile-card">
+                        <div class="profile-avatar">
+                            <div class="avatar-fallback">SR</div>
+                        </div>
+                        <h2 class="profile-name">Sourabh Rustagi</h2>
+                        <p class="profile-role">Engineering Manager | Spice Money</p>
+                        <p class="profile-location"><i class="fa-solid fa-location-dot"></i> Noida, India</p>
+                        
+                        <div class="profile-meta">
+                            <div class="meta-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:sourabhrustagi1@gmail.com">sourabhrustagi1@gmail.com</a>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+919818258311">+91 9818258311</a>
+                            </div>
+                        </div>
+
+                        <div class="profile-tags">
+                            <span class="skill-tag">Android</span>
+                            <span class="skill-tag">iOS</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Fintech</span>
+                            <span class="skill-tag">Clean Arch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar-wrapper container">
+                <div class="glass-card stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="14">0</div>
+                        <div class="stat-plus">+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-plus">M+</div>
+                        <div class="stat-label">AEON Active Users</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-plus">%</div>
+                        <div class="stat-label">BBPS Business Growth</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="8">0</div>
+                        <div class="stat-plus">+</div>
+                        <div class="stat-label">Production Apps Delivered</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Leadership Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Executive Overview</span>
+                    <h2 class="section-title">About Me & Leadership Philosophy</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="glass-card about-card">
+                        <div class="card-icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>Profile Summary</h3>
+                        <p>
+                            Highly accomplished Engineering Manager and Mobile Tech Leader with <strong>14 years</strong> in software development, project management, and team leadership. Expert in native Android (Kotlin/Java), iOS (Swift), cross-platform stacks (Flutter, React Native), and Clean Architecture principles.
+                        </p>
+                        <p>
+                            Proven track record of building high-ownership engineering cultures, driving technical roadmaps, mentoring developers, and steering disaster management & 24/7 operational stability.
+                        </p>
+                    </div>
+
+                    <div class="glass-card about-card">
+                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h3>AI-Driven Development Workflow</h3>
+                        <p>
+                            Pioneering modern development methodologies by leveraging AI tools to accelerate delivery cycles:
+                        </p>
+                        <ul class="check-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Coding & Refactoring:</strong> Cursor & Claude AI for rapid prototyping and clean architecture implementation.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Solution Design:</strong> Microsoft Copilot for documentation, stakeholder presentations, and solution design.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education & Soft Skills Cards -->
+                <div class="about-secondary-grid">
+                    <div class="glass-card">
+                        <div class="card-header-flex">
+                            <i class="fa-solid fa-graduation-cap header-icon"></i>
+                            <h3>Education</h3>
+                        </div>
+                        <div class="education-timeline">
+                            <div class="edu-item">
+                                <h4>Master of Computer Applications (MCA)</h4>
+                                <p class="edu-institution">Sikkim Manipal University</p>
+                            </div>
+                            <div class="edu-item">
+                                <h4>Bachelor of Commerce (B.Com)</h4>
+                                <p class="edu-institution">Delhi University</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card">
+                        <div class="card-header-flex">
+                            <i class="fa-solid fa-lightbulb header-icon"></i>
+                            <h3>Soft Skills & Leadership</h3>
+                        </div>
+                        <div class="soft-skills-grid">
+                            <div class="soft-skill-chip"><i class="fa-solid fa-comments"></i> Strategic Communication</div>
+                            <div class="soft-skill-chip"><i class="fa-solid fa-microscope"></i> Attention to Details</div>
+                            <div class="soft-skill-chip"><i class="fa-solid fa-people-roof"></i> People & Team Leadership</div>
+                            <div class="soft-skill-chip"><i class="fa-solid fa-chart-line"></i> Result-Oriented & Metrics Driven</div>
+                            <div class="soft-skill-chip"><i class="fa-solid fa-puzzle-piece"></i> Analytical Problem-Solving</div>
+                            <div class="soft-skill-chip"><i class="fa-solid fa-handshake"></i> Stakeholder Management</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Career Journey</span>
+                    <h2 class="section-title">Professional Work Experience</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Spice Money -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Engineering Manager</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> Spice Money</h4>
+                                    <p class="project-subtitle"><strong>Project:</strong> Spice Money Adhikari – Rural Fintech Enablement</p>
+                                </div>
+                                <span class="badge badge-primary">Mar 2024 – Present</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Spearheaded digital financial inclusion initiatives empowering rural merchants (Adhikari) across India through Aadhaar Enabled Payment System (AePS), Domestic Money Transfer (DMT), mini/micro ATM devices, BBPS bill payments, and credit/loan disbursements.
+                            </p>
+
+                            <div class="key-achievements">
+                                <h5>Key Result Areas & Impact:</h5>
+                                <ul>
+                                    <li><strong>BBPS & Wallet Integration:</strong> Spearheaded the complete implementation of Bharat Bill Payment System (BBPS) and wallet selection features across mobile and web platforms.</li>
+                                    <li><strong>BBPS Revamp & Bulk Payments:</strong> Innovated bulk bill payments, enabling users to pay multiple utility bills in a single transaction — boosting BBPS business by <strong>10%</strong>.</li>
+                                    <li><strong>Architecture Excellence:</strong> Implemented Clean Architecture, Test-Driven Development (TDD), and mobile engineering best practices.</li>
+                                    <li><strong>People Management:</strong> Managed hiring, onboarding, 1-on-1s, career development plans, and performance cycles for mobile engineers.</li>
+                                    <li><strong>Data-Driven Decisions:</strong> Monitored feature adoption and app stability via Firebase Analytics and Google Play Console.</li>
+                                </ul>
+                            </div>
+
+                            <div class="timeline-footer">
+                                <div class="tech-stack-badges">
+                                    <span class="badge">React Native</span>
+                                    <span class="badge">Android/iOS</span>
+                                    <span class="badge">AePS</span>
+                                    <span class="badge">BBPS</span>
+                                    <span class="badge">Micro ATM</span>
+                                    <span class="badge">Firebase</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://play.google.com/store/apps/details?id=in.spicemudra" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> App Link</a>
+                                    <a href="https://adhikari.spicemoney.com/login" target="_blank" rel="noopener" class="link-btn"><i class="fa-solid fa-globe"></i> Web Portal</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wander Innovations -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Mobile Lead Developer</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> Wander Innovations</h4>
+                                    <p class="project-subtitle"><strong>Project:</strong> AEON Wallet Malaysia: Scan to Pay</p>
+                                </div>
+                                <span class="badge badge-secondary">Sep 2018 – Mar 2024</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Developed and scaled AEON Wallet, a secure mobile payment platform serving over <strong>2 Million active users</strong> across Android, iOS, and Huawei AppGallery across AEON Group establishments in Malaysia.
+                            </p>
+
+                            <div class="key-achievements">
+                                <h5>Key Highlights & Deliverables:</h5>
+                                <ul>
+                                    <li><strong>Flutter Migration:</strong> Successfully migrated legacy Android applications to Flutter, significantly enhancing app performance, code maintainability, and cross-platform consistency.</li>
+                                    <li><strong>Payment Ecosystem Integration:</strong> Integrated AEON Credit Card for instant QR code scanning and payments across AEON Stores, BiG Hypermarkets, MaxValu, and partner merchants.</li>
+                                    <li><strong>Sprint Leadership:</strong> Partnered directly with the Director of App Products to balance sprint planning, feature delivery, and bug resolution.</li>
+                                    <li><strong>CI/CD & Version Control:</strong> Oversaw app release lifecycle with GitHub CI/CD automation pipelines.</li>
+                                </ul>
+                            </div>
+
+                            <div class="timeline-footer">
+                                <div class="tech-stack-badges">
+                                    <span class="badge">Flutter</span>
+                                    <span class="badge">Android</span>
+                                    <span class="badge">iOS</span>
+                                    <span class="badge">Java</span>
+                                    <span class="badge">QR Payments</span>
+                                    <span class="badge">GitHub CI/CD</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://play.google.com/store/apps/details?id=today.wander.acs&hl=en" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> App Link</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Publicis Sapient -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Senior Android Developer</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> Publicis Sapient</h4>
+                                    <p class="project-subtitle"><strong>Projects:</strong> SunCorp App & Bed Bath & Beyond</p>
+                                </div>
+                                <span class="badge badge-outline">Mar 2018 – Sep 2018</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Engineered high-traffic Android applications for leading international retail and banking clients, focusing on robust UI components, secure network layer communications, and performance optimization.
+                            </p>
+
+                            <div class="timeline-footer">
+                                <div class="tech-stack-badges">
+                                    <span class="badge">Android Native</span>
+                                    <span class="badge">Kotlin</span>
+                                    <span class="badge">Java</span>
+                                    <span class="badge">Banking/Retail</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://play.google.com/store/apps/details?id=au.com.suncorp.marketplace" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> SunCorp</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.bbby.bedbathandbeyond" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> Bed Bath & Beyond</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MindYourFleet -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Senior Android Developer</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> MindYourFleet</h4>
+                                    <p class="project-subtitle"><strong>Projects:</strong> Sewa Cabs (Customer & Driver Apps)</p>
+                                </div>
+                                <span class="badge badge-outline">Mar 2016 – Mar 2018</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Architected real-time cab booking and driver dispatch applications with GPS tracking, fare calculations, and push notification systems.
+                            </p>
+
+                            <div class="timeline-footer">
+                                <div class="tech-stack-badges">
+                                    <span class="badge">Android</span>
+                                    <span class="badge">GPS / Maps API</span>
+                                    <span class="badge">Real-time DB</span>
+                                    <span class="badge">Ride Hailing</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://play.google.com/store/apps/details?id=com.myf.sewacabs" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> Sewa Customer</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.myf.sewacabsrider" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> Sewa Driver</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Senpiper -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Senior Android Developer</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> Senpiper</h4>
+                                    <p class="project-subtitle"><strong>Project:</strong> SenPiper Enterprise Workflow App</p>
+                                </div>
+                                <span class="badge badge-outline">Dec 2014 – Feb 2016</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Built enterprise mobility solutions for workflow management, data collection, and field force tracking.
+                            </p>
+
+                            <div class="timeline-footer">
+                                <div class="tech-stack-badges">
+                                    <span class="badge">Android</span>
+                                    <span class="badge">Enterprise</span>
+                                    <span class="badge">REST APIs</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://play.google.com/store/apps/details?id=com.senpiper.android" target="_blank" rel="noopener" class="link-btn"><i class="fa-brands fa-google-play"></i> Senpiper App</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Early Career Roles -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="role-title">Software Developer & Freelance Engineer</h3>
+                                    <h4 class="company-name"><i class="fa-solid fa-building"></i> Mobizonetech | Inoxapps | 4cplus</h4>
+                                </div>
+                                <span class="badge badge-outline">Aug 2010 – Nov 2014</span>
+                            </div>
+
+                            <p class="timeline-desc">
+                                Formative years developing native Android applications, mobile utilities, web integration modules, and client projects.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Showcase Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Portfolio Highlights</span>
+                    <h2 class="section-title">Featured Production Applications</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="fintech">Fintech & Payments</button>
+                    <button class="filter-btn" data-filter="flutter">Flutter & Cross-Platform</button>
+                    <button class="filter-btn" data-filter="enterprise">Enterprise & Mobility</button>
+                </div>
+
+                <!-- Project Grid -->
+                <div class="projects-grid">
+
+                    <!-- Spice Money Adhikari -->
+                    <div class="project-card glass-card" data-category="fintech cross-platform">
+                        <div class="project-card-image">
+                            <div class="project-mockup fintech-bg">
+                                <i class="fa-solid fa-wallet mockup-icon"></i>
+                                <span class="mockup-tag">Fintech Leader</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">Fintech & Banking</span>
+                            <h3 class="project-title">Spice Money Adhikari</h3>
+                            <p class="project-desc">
+                                Comprehensive rural financial services platform providing AePS, Domestic Money Transfer, Micro ATM transactions, BBPS utility bill payments, and loans.
+                            </p>
+                            <div class="project-highlights">
+                                <span class="highlight-chip"><i class="fa-solid fa-bolt"></i> Bulk BBPS Payment (+10% Revenue)</span>
+                                <span class="highlight-chip"><i class="fa-solid fa-shield-halved"></i> Biometric AePS Security</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>React Native</span>
+                                    <span>Android/iOS</span>
+                                    <span>BBPS</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=in.spicemudra" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    Play Store <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AEON Wallet Malaysia -->
+                    <div class="project-card glass-card" data-category="fintech flutter">
+                        <div class="project-card-image">
+                            <div class="project-mockup aeon-bg">
+                                <i class="fa-solid fa-qrcode mockup-icon"></i>
+                                <span class="mockup-tag">2M+ Users</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">E-Wallet & Payments</span>
+                            <h3 class="project-title">AEON Wallet Malaysia</h3>
+                            <p class="project-desc">
+                                Major retail payment solution for AEON Group establishments in Malaysia. Enabled QR payments, credit card integration, and multi-store rewards across 2M+ active devices.
+                            </p>
+                            <div class="project-highlights">
+                                <span class="highlight-chip"><i class="fa-solid fa-users"></i> Scaled to 2M+ Active Users</span>
+                                <span class="highlight-chip"><i class="fa-solid fa-code-branch"></i> Migrated to Flutter</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>Flutter</span>
+                                    <span>Android/iOS/Huawei</span>
+                                    <span>QR Pay</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=today.wander.acs&hl=en" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                                    Play Store <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SunCorp App -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-card-image">
+                            <div class="project-mockup suncorp-bg">
+                                <i class="fa-solid fa-building-columns mockup-icon"></i>
+                                <span class="mockup-tag">Banking</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">Banking & Financial Services</span>
+                            <h3 class="project-title">SunCorp Marketplace</h3>
+                            <p class="project-desc">
+                                Banking and financial marketplace app for SunCorp Group Australia developed while at Publicis Sapient with high security standards.
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>Android</span>
+                                    <span>Kotlin</span>
+                                    <span>Security</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=au.com.suncorp.marketplace" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    Play Store <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bed Bath & Beyond -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-card-image">
+                            <div class="project-mockup bbby-bg">
+                                <i class="fa-solid fa-cart-shopping mockup-icon"></i>
+                                <span class="mockup-tag">E-Commerce</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">E-Commerce & Retail</span>
+                            <h3 class="project-title">Bed Bath & Beyond</h3>
+                            <p class="project-desc">
+                                High-traffic e-commerce shopping mobile application featuring catalog navigation, cart management, and seamless checkout experience.
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>Android</span>
+                                    <span>Java</span>
+                                    <span>Retail</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=com.bbby.bedbathandbeyond" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    Play Store <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sewa Cabs -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-card-image">
+                            <div class="project-mockup cab-bg">
+                                <i class="fa-solid fa-taxi mockup-icon"></i>
+                                <span class="mockup-tag">Mobility</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">Mobility & Ride Hailing</span>
+                            <h3 class="project-title">Sewa Cabs Ecosystem</h3>
+                            <p class="project-desc">
+                                Dual-app cab ecosystem (Customer & Driver apps) with real-time GPS tracking, ride dispatching, and automated fare calculations.
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>Android</span>
+                                    <span>Google Maps</span>
+                                    <span>Real-time</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=com.myf.sewacabs" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    Customer App <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SenPiper Enterprise -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-card-image">
+                            <div class="project-mockup senpiper-bg">
+                                <i class="fa-solid fa-diagram-project mockup-icon"></i>
+                                <span class="mockup-tag">Workflow</span>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-category">Enterprise Operations</span>
+                            <h3 class="project-title">Senpiper Mobile Enterprise</h3>
+                            <p class="project-desc">
+                                Enterprise workflow automation and field operations monitoring platform for distributed organization management.
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="tech-tags">
+                                    <span>Android</span>
+                                    <span>SQLite</span>
+                                    <span>Offline Sync</span>
+                                </div>
+                                <a href="https://play.google.com/store/apps/details?id=com.senpiper.android" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                    Play Store <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Core Competencies Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Technical Proficiency</span>
+                    <h2 class="section-title">Skills & Technology Matrix</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!-- Mobile Languages & Frameworks -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-card-header">
+                            <i class="fa-solid fa-mobile-screen-button skill-icon"></i>
+                            <h3>Mobile Stack & Languages</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Kotlin & Android SDK</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Flutter & Dart</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React Native</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Swift (iOS) & Java</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Gateways & Fintech -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-card-header">
+                            <i class="fa-solid fa-credit-card skill-icon"></i>
+                            <h3>Fintech & Payment Systems</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Bharat Bill Payment System (BBPS)</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Aadhaar Enabled Payment System (AePS)</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Domestic Money Transfer (DMT)</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Mini / Micro ATM Integration</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> RazorPay & Paytm Integration</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> JusPay & PayUMoney</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Google In-App Billing</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Prepaid Cards & Loans Facilitation</span>
+                        </div>
+                    </div>
+
+                    <!-- Architecture & Engineering Excellence -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-card-header">
+                            <i class="fa-solid fa-sitemap skill-icon"></i>
+                            <h3>Architecture & Analytics</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Clean Architecture Principles</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Test-Driven Development (TDD)</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Offline Data Handling & Sync</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Firebase Analytics & Crashlytics</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Google Play Console & Funnel Tracking</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> GTV & Conversion Tracking</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> GitHub Actions & CI/CD Pipelines</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Management -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-card-header">
+                            <i class="fa-solid fa-list-check skill-icon"></i>
+                            <h3>Tools, Design & Management</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Agile Project Management & Jira</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Figma, Zeplin & InVision</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Photoshop & GIMP</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Spring Boot Backend Basics</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> SQLite3, MySQL & Firebase DB</span>
+                            <span class="pill-item"><i class="fa-solid fa-check"></i> Slack & MS Teams Collaboration</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Let's Connect & Collaborate</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-side">
+                        <div class="glass-card contact-info-card">
+                            <h3>Contact Information</h3>
+                            <p>Looking for a seasoned Engineering Manager to lead mobile innovation or discuss fintech architecture? Reach out directly!</p>
+
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                                    <div>
+                                        <span class="detail-label">Email Address</span>
+                                        <a href="mailto:sourabhrustagi1@gmail.com" class="detail-value">sourabhrustagi1@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                                    <div>
+                                        <span class="detail-label">Phone Number</span>
+                                        <a href="tel:+919818258311" class="detail-value">+91 9818258311</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                                    <div>
+                                        <span class="detail-label">Location</span>
+                                        <span class="detail-value">Noida, Uttar Pradesh, India</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="icon-circle"><i class="fa-brands fa-linkedin-in"></i></div>
+                                    <div>
+                                        <span class="detail-label">LinkedIn</span>
+                                        <a href="https://www.linkedin.com/in/sourabh-rustagi/" target="_blank" rel="noopener" class="detail-value">linkedin.com/in/sourabh-rustagi</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-side">
+                        <div class="glass-card contact-form-card">
+                            <h3>Send Me a Message</h3>
+                            <form id="contact-form" class="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="John Doe">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" required placeholder="john@example.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" required placeholder="Engineering Management / Opportunity">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" rows="4" required placeholder="Hello Sourabh, I'd like to discuss..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-block">
+                                    <i class="fa-solid fa-paper-plane"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Resume Modal -->
+    <div class="modal-overlay" id="resume-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-file-invoice"></i> Sourabh Rustagi - Resume Preview</h3>
+                <button class="modal-close-btn" id="btn-close-resume" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body" id="resume-printable-area">
+                <div class="resume-preview-header">
+                    <h2>SOURABH RUSTAGI</h2>
+                    <p class="resume-preview-role">Engineering Manager | Mobile Tech Leader</p>
+                    <p class="resume-preview-meta">+91-9818258311 | sourabhrustagi1@gmail.com | Noida, India</p>
+                </div>
+                <hr>
+                <div class="resume-preview-section">
+                    <h4>Executive Summary</h4>
+                    <p>Highly experienced engineering manager and mobile tech leader with 14 years in software development, project management, and team leadership. Expert in Android, iOS, cross-platform mobile stack, and software architecture. Proven success guiding cross-functional teams in the design and delivery of user-centric, scalable solutions.</p>
+                </div>
+                <div class="resume-preview-section">
+                    <h4>Core Education</h4>
+                    <p><strong>MCA</strong> - Sikkim Manipal University | <strong>B.Com</strong> - Delhi University</p>
+                </div>
+                <div class="resume-preview-section">
+                    <h4>Key Experience Highlights</h4>
+                    <ul>
+                        <li><strong>Spice Money (Mar 2024 - Present):</strong> Engineering Manager. Spearheaded BBPS revamp, Bulk BBPS payments (10% business boost), AePS biometric payments, and team management.</li>
+                        <li><strong>Wander Innovations (Sep 2018 - Mar 2024):</strong> Mobile Lead Developer. Scaled AEON Wallet Malaysia to 2M+ active users, migrated Android codebase to Flutter.</li>
+                        <li><strong>Publicis Sapient, MindYourFleet, Senpiper:</strong> Senior Android Developer roles delivering SunCorp App, Bed Bath & Beyond, and Sewa Cabs.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print / Save as PDF</button>
+                <button class="btn btn-outline" id="btn-close-resume-2">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year">2026</span> Sourabh Rustagi. All rights reserved.</p>
+            <p class="footer-subtext">Designed for Executive Engineering & Mobile Leadership</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Message sent successfully!</div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

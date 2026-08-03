@@ -1,0 +1,22 @@
+{
+  "name": "sourabh-rustagi-portfolio",
+  "version": "1.0.0",
+  "description": "Executive portfolio website for Sourabh Rustagi - Engineering Manager & Mobile Tech Leader",
+  "scripts": {
+    "start": "bash scripts/launch.sh",
+    "dev": "bash scripts/launch.sh",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "portfolio",
+    "engineering-manager",
+    "mobile-architect",
+    "android",
+    "ios",
+    "flutter",
+    "react-native",
+    "fintech"
+  ],
+  "author": "Sourabh Rustagi",
+  "license": "ISC"
+}
